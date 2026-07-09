@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.logo {
+  font-weight: bolder;
+  font-size: 1.8rem;
+}
+
+header, .container {
+  background-color: #1F2937;
+  color: #F9FAF8;
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+}
+
+.container p {
+  font-weight: 200;
+}
+
+ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+ul li a{
+  color: #F9FAF8;
+  text-decoration: none;
+}
+
+.texts , h1 {
+  font-size: 48px;
+  font-weight: 900;
+}
+
+.texts  p {
+  font-size: 18px;
+  color: #E5E7EB;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  padding: 5rem;
+  gap: 3em;
+}
+
+button {
+  background-color: #3882F6;
+  color: white;
+  padding: 0rem 1.5rem;
+  border-radius: 0.8rem;
+  border: none;
+}
+
+
+
+.randomClients h2 {
+text-align: center;
+margin: 40px;
+font-size: 36px;
+color: #1F2937;
+font-weight: 900;
+}
+
+.container2 {
+  display: flex;
+  justify-content: space-around;
+  color: #1F2937;
+}
+
+.miniContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.miniContainer p {
+  align-self: flex-end;
+}
+
+.quote {
+  background-color: #E5E7EB;
+  margin: 40px 0;
+  padding: 100px;
+
+
+}
+
+.quote h1 {
+  font-size: 36px;
+  color: #1F2937;
+  font-weight: 300;
+}
+
+.call-to-action {
+  background-color: #3882F6;
+  display: flex;
+  justify-content: space-between;
+  margin: 100px;
+  padding: 50px;
+  border-radius: 10px;
+  color: #F9FAF8;
+}
+
+.call-to-action button {
+  background-color: #3882F6;
+  color: white;
+  padding: 0rem 1.5rem;
+  border-radius: 0.8rem;
+  border: 2px solid white;
+}
+
+footer {
+  padding: 40px;
+  color: #F9FAF8;
+  background-color: #1F2937;
+  text-align: center;
+}
